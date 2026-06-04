@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <!-- google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- icon  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="web">
+        <!-- nav  -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid navfiex">
+                <a class="navbar-brand mx-4 fs-3" href="/">College</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto me-4 mb-2 mb-lg-0 fs-5">
+                        <li class="nav-item mx-2">
+                            <a class="nav-link active mainc" aria-current="page" href="/"
+                                style="color: #2086b8 !important;">Home</a>
+                        </li>
+                        <li class="nav-item mx-2 dropdown">
+                            <a class="nav-link dropdown-toggle" href="/about" data-bs-toggle="dropdown" aria-expanded="false"
+                                role="button">About</a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a href="/about/head1" class="dropdown-item">head1</a></li>
+                                <li><a href="/about/head2" class="dropdown-item">head2</a></li>
+                                <li><a href="/about/head3" class="dropdown-item">head3</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link" href="/student-life">Student life</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link" href="/news">News</a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link" href="/events">Event</a>
+                        </li>
+                        <li class="nav-item mx-2 dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                More Page
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="/news/details">News details</a></li>
+                                <li><a class="dropdown-item" href="/events/details">Event details</a></li>
+                                <li><a class="dropdown-item" href="/privacy">privacy</a></li>
+                                <li><a class="dropdown-item" href="/terms">Terms Of Service</a></li>
+                                <li><a class="dropdown-item" href="/404">Error 404</a></li>
+                                <li><a class="dropdown-item" href="/starter">Starter page</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- end nav -->
+
+        <!-- hero  -->
+        <div class="w-100">
+
+            <div class="container-fluid py-5">
+                <div class="hero align-items-center justify-content-center g-4">
+
+                    <!-- Left Content -->
+                    <div class="hero-left">
+                        <div class="herotitle">
+                            <h1 class="fw-bold mb-3 textname">Inspiring Excellence Through Education</h1>
+                            <p class="text-muted mb-4">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas eget lacus id
+                                tortor facilisis tincidunt. Donec gravida risus at sollicitudin luctus.
+                            </p>
+
+                            <!-- Stats -->
+                            <div class="number d-flex flex-wrap justify-content-start gap-3 mb-4">
+                                <span class="text-center">
+                                    <p class="h4 mb-0 fw-bold textname">96%</p>
+                                    <p class="mb-0 small">Employment Rate</p>
+                                </span>
+                                <span class="text-center">
+                                    <p class="h4 mb-0 fw-bold textname">12:1</p>
+                                    <p class="mb-0 small">Student-Teacher Ratio</p>
+                                </span>
+                                <span class="text-center">
+                                    <p class="h4 mb-0 fw-bold textname">50+</p>
+                                    <p class="mb-0 small">Programs</p>
+                                </span>
+                            </div>
+
+                            <!-- Buttons -->
+                            <div class="buttongroup d-flex flex-wrap gap-2">
+                                <!-- <button class="btn bu px-4 py-2">Start Your Journey</button> -->
+                                <button class="bu">Start Your Journey</button>
+                                <button class="sidebu">Virtual Tour</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="hero-right">
+                        <div class="rightimg w-100">
+                            <img src="https://bootstrapmade.com/content/demo/College/assets/img/education/showcase-6.webp"
+                                class="img-fluid rounded-3 shadow" alt="Students learning in classroom" loading="lazy">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- hero end  -->
+
+        <!-- card  -->
+        <div class="cardfuled container">
+            <div class="cardmain g-4">
+
+                <!-- Card 1: Innovative Curriculum -->
+                <div class="feature-card">
+                    <div class="d-flex align-items-start">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <div>
+                            <h3 class="feature-title">Innovative Curriculum</h3>
+                            <p class="feature-description">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas eget lacus facilisis.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Modern Facilities -->
+                <div class="feature-card">
+                    <div class="d-flex align-items-start">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-laptop"></i>
+                        </div>
+                        <div>
+                            <h3 class="feature-title">Modern Facilities</h3>
+                            <p class="feature-description">
+                                Donec gravida risus at sollicitudin luctus. Nullam feugiat odio vitae justo pharetra.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Expert Faculty -->
+                <div class="feature-card">
+                    <div class="d-flex align-items-start">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-users-viewfinder"></i>
+                        </div>
+                        <div>
+                            <h3 class="feature-title">Expert Faculty</h3>
+                            <p class="feature-description">
+                                Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- end card  -->
+
+        <!-- line box  -->
+        <div class="boxmain">
+            <div class="container py-4">
+                <div class="container-fluid d-flex justify-content-between flex-wrap">
+                    <div class="d-flex boxrespon justify-content-around">
+                        <div class="box1 d-flex flex-column mx-2">
+                            <span2><b>
+                                    <h1>15</h1>
+                                </b></span2>
+                            <span2>NOV</span2>
+                        </div>
+                        <div class="box2 d-flex flex-column justify-content-center mx-2">
+                            <b>
+                                <h3>Spring Semester Open House</h3>
+                            </b>
+                            <p>Join us to explore campus facilities, meet our faculty, and learn about scholarship
+                                opportunities.</p>
+                        </div>
+                    </div>
+                    <div class="box3 mx-2">
+                        <spanbox>RSVP Now</spanbox>
+                        <p>Starts in 3 weeks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- line box end  -->
+
+        <!-- our stroy  -->
+        <div class="w-100">
+            <div class="container py-4">
+                <div class="our">
+                    <div class="ourleft d-flex flex-column">
+                        <p>our story</p>
+                        <h1>Educating Minds, Inspiring Hearts</h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas vitae odio ac nisi
+                            tristique venenatis. Nullam feugiat ipsum vitae justo finibus, in sagittis dolor malesuada.
+                            Aenean vel fringilla est, a vulputate massa .
+                        </p>
+                        <div class="borderline">
+                            <div class="container-fluid">
+                                <div class="texttitile">
+                                    <op></op>
+                                    <h4>1965</h4>
+                                    <p>Etiam at tincidunt arcu. Pellentesque habitant morbi tristique senectus et netus
+                                        et malesuada fames ac turpis egestas.
+                                    </p>
+                                </div>
+                                <div class="texttitile">
+                                    <op></op>
+                                    <h4>1982</h4>
+                                    <p>Donec dignissim, odio ac imperdiet luctus, ante nisl accumsan justo, nec tempus
+                                        augue mi in nulla.
+                                    </p>
+                                </div>
+                                <div class="texttitile">
+                                    <op></op>
+                                    <h4>1998</h4>
+                                    <p>Suspendisse potenti. Nullam lacinia dictum auctor. Phasellus euismod sem at dui
+                                        imperdiet, ac tincidunt mi placerat.</p>
+                                </div>
+                                <div class="texttitile">
+                                    <op></op>
+                                    <h4>2010</h4>
+                                    <p>Vestibulum ultrices magna ut faucibus sollicitudin. Sed eget venenatis enim, nec
+                                        imperdiet ex.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ourleft">
+                        <img src="https://bootstrapmade.com/content/demo/College/assets/img/education/campus-5.webp"
+                            alt="">
+                        <div class="ourbox">
+                            <div class="tool1">
+                                <jo>
+                                    <pw></pw>
+                                    <h3>Our Mission</h3>
+                                </jo>
+                                <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
+                                    curae; Donec velit neque, auctor sit amet aliquam vel, ullamcorper sit amet ligula.
+                                </p>
+                            </div>
+                            <div class="tool1">
+                                <jo>
+                                    <pw></pw>
+                                    <h3>Our Vision</h3>
+                                </jo>
+                                <p>Nulla porttitor accumsan tincidunt. Mauris blandit aliquet elit, eget tincidunt nibh
+                                    pulvinar a. Cras ultricies ligula sed magna dictum porta.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- our story end -->
+
+        <!-- core  -->
+        <div class="core">
+            <div class="container-fluid">
+                <div class="coremain px-4">
+                    <div class="coretitle py-4">
+                        <h1 style="font-size: 44px; text-align: center;">Core Values</h1>
+                    </div>
+                    <div class="corebox">
+                        <div class="valuebox">
+                            <p><i class="fa-solid fa-book-open fa-xl"></i></p>
+                            <h3>Academic Excellence</h3>
+                            <pq>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</pq>
+                        </div>
+                        <div class="valuebox">
+                            <p><i class="fa-solid fa-people-line fa-xl"></i></p>
+                            <h3>Academic Excellence</h3>
+                            <pq>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</pq>
+                        </div>
+                        <div class="valuebox">
+                            <p><i class="fa-solid fa-lightbulb fa-xl"></i></p>
+                            <h3>Academic Excellence</h3>
+                            <pq>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</pq>
+                        </div>
+                        <div class="valuebox">
+                            <p><i class="fa-solid fa-earth-americas fa-2xl"></i></p>
+                            <h3>Academic Excellence</h3>
+                            <pq>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi.</pq>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end core  -->
+
+        <!-- Featured -->
+        <div class="container-fluid">
+            <div class="w-100">
+                <div class="Featured">
+                    <div class="Featuredtitle" align="center">
+                        <h1 align="center">Featured Programs</h1>
+                        <div class="progers">
+                            <div class="progress justify-content-center" role="progressbar" aria-label="Basic example"
+                                aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 35%; background: #04415f;" align="center"></div>
+                            </div>
+                        </div>
+                        <p>His needs result from something escape him indeed are consectetur will</p>
+                    </div>
+                    <div class="feadmain">
+                        <div class="feadleft">
+                            <div class="card">
+                                <img src="https://bootstrapmade.com/content/demo/College/assets/img/education/campus-3.webp"
+                                    class="card-img-top" alt="...">
+                                    <div class="point">Popular</div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Engineering & Technology</h5>
+
+                                    <span class="iconfead"> <i class="fa-solid fa-user-group fa-xs"
+                                            style="color: #04415f !important;"></i> &nbsp; 450 + Students
+                                        &nbsp;&nbsp;&nbsp;&nbsp;
+                                        <i class="fa-solid fa-medal fa-xs" style="color: #04415f !important;"></i> 95%
+                                        Success Rate </span>
+
+                                    <p class="card-text">But so that you may see from where all this error of those who
+                                        accuse pleasure and praise pain has arisen, I will reveal the whole matter, and
+                                        the very things which are from that discoverer of truth.</p>
+
+                                    <span style="color: #04415f;"> <i class="fa-regular fa-calendar fa-sm"></i>
+                                        &nbsp;&nbsp; Duration: 4 Years &nbsp;&nbsp;&nbsp;&nbsp;
+                                        <i class="fa-solid fa-graduation-cap fa-sm"></i> Bachelor's Degree </span><br>
+
+                                    <button class="disbtn">Discover Program</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feadright">
+                            <div class="feadbox">
+                                <div class="">
+                                    <img src="https://bootstrapmade.com/content/demo/College/assets/img/education/education-4.webp"
+                                        width="80" alt="">
+                                </div>
+                                <div class="">
+                                    <h3>Business Management</h3>
+                                    <p>For no one despises, hates, or flees pleasure itself because it is pleasure.</p>
+                                    <span>3 Years &nbsp;&nbsp; Master's Degree</span>
+                                </div>
+                                <div class=""> <i class="fa-solid fa-arrow-right fa-xl"></i> </div>
+                            </div>
+
+                            <div class="feadbox">
+                                <div class="">
+                                    <img src="https://bootstrapmade.com/content/demo/College/assets/img/education/education-6.webp"
+                                        width="80" alt="">
+                                </div>
+                                <div class="">
+                                    <h3>Digital Marketing</h3>
+                                    <p>But truly we both accuse and consider those most worthy of just hatred who are
+                                        present with flattery.</p>
+                                    <span>2 Years
+                                        &nbsp;&nbsp; Certificate</span>
+                                </div>
+                                <div class=""> <i class="fa-solid fa-arrow-right fa-xl"></i> </div>
+                            </div>
+
+                            <div class="feadbox">
+                                <div class="">
+                                    <img src="https://bootstrapmade.com/content/demo/College/assets/img/education/education-8.webp"
+                                        width="80" alt="">
+                                </div>
+                                <div class="">
+                                    <h3>Health Sciences</h3>
+                                    <p>But at certain times, and often either due to duties or the necessities of life.
+                                    </p>
+                                    <span>5 Years &nbsp;&nbsp; Bachelor's Degree</span>
+                                </div>
+                                <div class=""> <i class="fa-solid fa-arrow-right fa-xl"></i> </div>
+                            </div>
+
+                            <div class="feadbox">
+                                <div class="">
+                                    <img src="https://bootstrapmade.com/content/demo/College/assets/img/education/education-10.webp"
+                                        width="80" alt="">
+                                </div>
+                                <div class="">
+                                    <h3>Creative Arts</h3>
+                                    <p>And indeed, the distinction between these things is easy and quick, for in free
+                                        time.</p>
+                                    <span>3 Years &nbsp;&nbsp; Bachelor's Degree</span>
+                                </div>
+                                <div class=""> <i class="fa-solid fa-arrow-right fa-xl"></i> </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end Featured -->
+
+    </div>
+</body>
+
+</html>
